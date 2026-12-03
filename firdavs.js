@@ -1,3 +1,1 @@
-salom men firdavs emasman
-
-
+console.log("salom  dunyo")
